@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "title": "🚀 New Update Available!",
+  "message": "A brand new version is ready! Get better performance, new features, and a smoother experience.",
+  "button_text_update": "Update Now",
+  "button_text_later": "Maybe Later",
+  "url": "https://t.me/modapphub1",
+  "show_dont_show_checkbox": false,
+  "force_update": true,
+  "icon_url": "https://cdn-icons-png.flaticon.com/512/992/992700.png"
+}
